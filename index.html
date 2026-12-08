@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVA DIGITAL — Fictional Digital Agency Concept</title>
+    <meta
+      name="description"
+      content="Fictional digital design and engineering agency concept created for a website development portfolio."
+    />
+    <meta property="og:title" content="NOVA DIGITAL — Fictional Digital Agency Concept" />
+    <meta
+      property="og:description"
+      content="Fictional digital design and engineering agency concept created for a website development portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- 1. Navigation Bar (3-zone contract: Wordmark — 4 Links — 1 Primary Action) -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="NOVA DIGITAL Home">NOVA DIGITAL</a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#services" class="nav-link" data-nav-link="services">Services</a>
+          <a href="#about" class="nav-link" data-nav-link="about">About</a>
+          <a href="#why-us" class="nav-link" data-nav-link="why-us">Why Us</a>
+          <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary header-cta">Start a Project</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="hamburger-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#why-us" class="mobile-nav-link">Why Us</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a href="#contact" class="btn btn-primary mobile-drawer-cta">Start a Project</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 2. Hero Section -->
+      <section class="hero-section" id="top">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <p class="section-eyebrow">Fictional Agency Concept &middot; Portfolio Showcase</p>
+              <h1 class="hero-title">Digital products and websites built for clarity and craft.</h1>
+              <p class="hero-description">
+                NOVA DIGITAL is a fictional digital design and engineering agency concept created
+                for a website development portfolio—showcasing editorial brand systems, responsive
+                web architecture, and clean front-end engineering.
+              </p>
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Try Demo Inquiry Form</a>
+                <a href="#services" class="btn-text-link">
+                  Explore Services
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-media-frame">
+              <div class="media-fallback" aria-hidden="true">
+                <span>NOVA DIGITAL Studio Concept</span>
+              </div>
+              <img
+                src="/src/assets/images/hero_agency_studio_1796468907136.jpg"
+                alt="Minimalist architectural studio interior with oak table, cream plaster walls, and dark steel windows"
+                class="hero-image"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <!-- Full-width focus strip below the hero split -->
+          <div class="proof-strip" aria-label="Core agency concept disciplines">
+            <div class="proof-item">
+              <span class="proof-value">01</span>
+              <span class="proof-label">Brand &amp; Visual Identity Systems</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">02</span>
+              <span class="proof-label">Responsive Web Architecture</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">03</span>
+              <span class="proof-label">Accessible Interface Design</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">04</span>
+              <span class="proof-label">Semantic HTML, CSS &amp; JS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Services Section (3 Service Cards + Adjacent Client Outcomes) -->
+      <section class="services-section section-spacing" id="services">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Capabilities</p>
+              <h2 class="section-title">Three focused disciplines under one roof.</h2>
+            </div>
+            <p class="section-subtitle">
+              A concept agency model built around deliberate focus—uniting brand strategy,
+              visual craft, and front-end code in one cohesive workflow.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Card 1 -->
+            <article class="service-card reveal-on-scroll" data-service="Brand &amp; Visual Systems">
+              <div class="service-card-top">
+                <span class="service-index">01</span>
+                <span class="service-meta">Identity &middot; Art Direction</span>
+              </div>
+              <h3 class="service-title">Brand &amp; Visual Systems</h3>
+              <p class="service-description">
+                Clear brand positioning and cohesive visual languages structured to scale cleanly
+                across web, digital products, and editorial layouts.
+              </p>
+              <ul class="service-deliverables">
+                <li>Brand positioning &amp; messaging structure</li>
+                <li>Typography scales &amp; neutral color token systems</li>
+                <li>Editorial layout guidelines &amp; brand assets</li>
+              </ul>
+              <button
+                type="button"
+                class="service-action"
+                data-select-service="Brand & Visual Systems"
+              >
+                Select Brand Systems in Demo <span aria-hidden="true">&rarr;</span>
+              </button>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="service-card service-card-featured reveal-on-scroll"
+              data-service="Web Design &amp; Engineering"
+            >
+              <div class="service-card-top">
+                <span class="service-index">02</span>
+                <span class="service-meta">Flagship Sites &middot; Craft</span>
+              </div>
+              <h3 class="service-title">Web Design &amp; Engineering</h3>
+              <p class="service-description">
+                Custom-designed websites built with clean visual hierarchy, accessible semantic
+                markup, and responsive precision across desktop, tablet, and mobile.
+              </p>
+              <ul class="service-deliverables">
+                <li>Information architecture &amp; editorial copy structure</li>
+                <li>Responsive UI design &amp; subtle motion craft</li>
+                <li>Clean semantic HTML, modular CSS &amp; vanilla JavaScript</li>
+              </ul>
+              <button
+                type="button"
+                class="service-action"
+                data-select-service="Web Design & Engineering"
+              >
+                Select Web Engineering in Demo <span aria-hidden="true">&rarr;</span>
+              </button>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="service-card reveal-on-scroll" data-service="Product UX &amp; Architecture">
+              <div class="service-card-top">
+                <span class="service-index">03</span>
+                <span class="service-meta">Interfaces &middot; Design Systems</span>
+              </div>
+              <h3 class="service-title">Product UX &amp; Architecture</h3>
+              <p class="service-description">
+                Intuitive web application interfaces and modular component libraries shaped around
+                clear user flows and thoughtful interaction patterns.
+              </p>
+              <ul class="service-deliverables">
+                <li>User flow mapping &amp; interactive wireframes</li>
+                <li>Reusable UI component libraries &amp; style tokens</li>
+                <li>Form usability, validation &amp; state prototyping</li>
+              </ul>
+              <button
+                type="button"
+                class="service-action"
+                data-select-service="Product UX & Architecture"
+              >
+                Select Product UX in Demo <span aria-hidden="true">&rarr;</span>
+              </button>
+            </article>
+          </div>
+
+          <!-- Concept Craft & Architecture Showcase Band -->
+          <div class="case-proof-band reveal-on-scroll">
+            <div class="case-proof-media">
+              <div class="media-fallback" aria-hidden="true">
+                <span>Portfolio Concept Craft</span>
+              </div>
+              <img
+                src="/src/assets/images/studio_craft_detail_1796468908245.jpg"
+                alt="Minimalist studio desk showing editorial web typography and architectural materials"
+                class="case-proof-image"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+
+            <div class="case-proof-list">
+              <div class="case-proof-header">
+                <p class="section-eyebrow">Concept Focus</p>
+                <h3 class="case-proof-heading">Restraint, proportion, and readable structure.</h3>
+              </div>
+
+              <div class="case-row">
+                <div class="case-client">
+                  <span class="case-name">Editorial Design System</span>
+                  <span class="case-scope">Cream, Off-White &amp; Charcoal</span>
+                </div>
+                <div class="case-metric">
+                  <span class="case-figure">60/30/10</span>
+                  <span class="case-detail">Disciplined neutral canvas, hairline surfaces, and focused ink contrast</span>
+                </div>
+              </div>
+
+              <div class="case-row">
+                <div class="case-client">
+                  <span class="case-name">Front-End Implementation</span>
+                  <span class="case-scope">HTML5 &middot; CSS3 &middot; Vanilla JS</span>
+                </div>
+                <div class="case-metric">
+                  <span class="case-figure">Zero</span>
+                  <span class="case-detail">External UI frameworks or paid backend dependencies required</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. About Section -->
+      <section class="about-section section-spacing" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media-column reveal-on-scroll">
+              <div class="about-media-frame">
+                <div class="media-fallback" aria-hidden="true">
+                  <span>NOVA DIGITAL Concept</span>
+                </div>
+                <img
+                  src="/src/assets/images/about_agency_collaboration_1796468908703.jpg"
+                  alt="Editorial studio photograph of designers reviewing printed grid layouts and a laptop on a stone table"
+                  class="about-image"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+
+              <aside class="client-testimonial" aria-label="Portfolio concept disclosure">
+                <p class="testimonial-quote">
+                  <strong>Portfolio Concept Note:</strong> NOVA DIGITAL is a fictional digital
+                  agency created as a web development portfolio piece. All brand copy, service
+                  offerings, and studio visuals illustrate front-end design and layout craftsmanship
+                  rather than an operating agency.
+                </p>
+                <p class="testimonial-author">
+                  Concept Showcase &middot; Website Development Portfolio
+                </p>
+              </aside>
+            </div>
+
+            <div class="about-content-column reveal-on-scroll">
+              <p class="section-eyebrow">About This Concept</p>
+              <h2 class="section-title">A fictional studio built around deliberate craftsmanship.</h2>
+              <p class="about-lead">
+                NOVA DIGITAL is conceived as an antidote to bloated agency templates—pairing
+                strategy, editorial visual design, and front-end engineering inside a calm,
+                structured web experience.
+              </p>
+              <p class="about-body">
+                Designed for a website development portfolio, this project demonstrates how warm
+                cream surfaces, dark charcoal contrast, restrained typography, and thoughtful
+                spacing work together to present a digital studio without relying on flashy visual
+                gimmicks.
+              </p>
+
+              <!-- Interactive Working Process Switcher -->
+              <div class="process-box">
+                <div class="process-tabs" role="tablist" aria-label="Conceptual agency workflow phases">
+                  <button
+                    type="button"
+                    role="tab"
+                    class="process-tab is-active"
+                    id="tab-discover"
+                    aria-selected="true"
+                    aria-controls="panel-discover"
+                    data-process-tab="discover"
+                  >
+                    01. Discovery
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    class="process-tab"
+                    id="tab-architect"
+                    aria-selected="false"
+                    aria-controls="panel-architect"
+                    data-process-tab="architect"
+                  >
+                    02. Architecture
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    class="process-tab"
+                    id="tab-deliver"
+                    aria-selected="false"
+                    aria-controls="panel-deliver"
+                    data-process-tab="deliver"
+                  >
+                    03. Delivery
+                  </button>
+                </div>
+
+                <div class="process-panels">
+                  <div
+                    role="tabpanel"
+                    id="panel-discover"
+                    aria-labelledby="tab-discover"
+                    class="process-panel is-active"
+                    data-process-panel="discover"
+                  >
+                    <p>
+                      Clarify brand positioning, define audience priorities, and organize content
+                      into a focused strategic brief before establishing visual direction.
+                    </p>
+                  </div>
+                  <div
+                    role="tabpanel"
+                    id="panel-architect"
+                    aria-labelledby="tab-architect"
+                    class="process-panel"
+                    data-process-panel="architect"
+                    hidden
+                  >
+                    <p>
+                      Translate content hierarchy into responsive grids and interactive browser
+                      prototypes so layout proportions and navigation flow are evaluated directly on
+                      screen.
+                    </p>
+                  </div>
+                  <div
+                    role="tabpanel"
+                    id="panel-deliver"
+                    aria-labelledby="tab-deliver"
+                    class="process-panel"
+                    data-process-panel="deliver"
+                    hidden
+                  >
+                    <p>
+                      Implement semantic HTML, maintainable CSS custom properties, accessibility
+                      checks, and lightweight vanilla JavaScript interactions across every viewport.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Why Choose Us Section (Dark Charcoal Architectural Band) -->
+      <section class="why-section section-spacing" id="why-us">
+        <div class="container">
+          <div class="why-header">
+            <div>
+              <p class="section-eyebrow why-eyebrow">Why Choose Us</p>
+              <h2 class="section-title why-title">Built around clarity, restraint, and craft.</h2>
+            </div>
+            <p class="why-subtitle">
+              Four design and engineering principles that define the NOVA DIGITAL agency concept.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-item reveal-on-scroll">
+              <span class="why-number">01</span>
+              <h3 class="why-item-title">Focused Collaboration</h3>
+              <p class="why-item-text">
+                Structured around a direct workflow where brand strategy, interface design, and
+                front-end code stay closely aligned from concept to completion.
+              </p>
+            </article>
+
+            <article class="why-item reveal-on-scroll">
+              <span class="why-number">02</span>
+              <h3 class="why-item-title">Intentional Typography</h3>
+              <p class="why-item-text">
+                Balanced type hierarchy, generous whitespace, and calm warm-neutral contrast ensure
+                every section reads effortlessly on any screen size.
+              </p>
+            </article>
+
+            <article class="why-item reveal-on-scroll">
+              <span class="why-number">03</span>
+              <h3 class="why-item-title">Accessible Engineering</h3>
+              <p class="why-item-text">
+                Semantic HTML5 landmarks, WCAG AA color contrast, keyboard focus states, and
+                reduced-motion support are treated as core standards.
+              </p>
+            </article>
+
+            <article class="why-item reveal-on-scroll">
+              <span class="why-number">04</span>
+              <h3 class="why-item-title">Clean Modular Code</h3>
+              <p class="why-item-text">
+                Organized CSS custom properties and dependency-free vanilla JavaScript keep the
+                architecture readable, responsive, and easy to extend.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section with Functional Front-End Contact Form -->
+      <section class="contact-section section-spacing" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info reveal-on-scroll">
+              <p class="section-eyebrow">Interactive Form Demo</p>
+              <h2 class="section-title">Explore the inquiry form experience.</h2>
+              <p class="contact-intro">
+                This contact section demonstrates an accessible front-end agency inquiry workflow.
+                Because NOVA DIGITAL is a fictional portfolio concept, form submissions run locally
+                in your browser and do not send messages to a server.
+              </p>
+
+              <div class="contact-details-list">
+                <div class="contact-detail-row">
+                  <span class="contact-detail-label">Project Status</span>
+                  <span class="contact-detail-value">Fictional Agency Concept</span>
+                </div>
+                <div class="contact-detail-row">
+                  <span class="contact-detail-label">Form Behavior</span>
+                  <span class="contact-detail-value">Front-End Demo Only</span>
+                </div>
+                <div class="contact-detail-row">
+                  <span class="contact-detail-label">Built With</span>
+                  <span class="contact-detail-value">HTML &middot; CSS &middot; Vanilla JS</span>
+                </div>
+              </div>
+
+              <div class="next-steps-box">
+                <h3 class="next-steps-title">How this demonstration works</h3>
+                <ol class="next-steps-list">
+                  <li>Required fields validate name, email format, and brief length live.</li>
+                  <li>Selecting any service card button above pre-fills the service field.</li>
+                  <li>Submitting previews a local confirmation summary without sending data.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="contact-form-card reveal-on-scroll">
+              <div class="form-demo-banner" role="note">
+                <strong>Front-End Demonstration:</strong> This form does not submit data to a
+                server or send real emails.
+              </div>
+
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="full-name" class="form-label">
+                      Full Name <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="full-name"
+                      name="fullName"
+                      class="form-input"
+                      placeholder="Alex Mercer"
+                      autocomplete="name"
+                      required
+                    />
+                    <p class="field-error" id="error-full-name" role="alert"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="work-email" class="form-label">
+                      Email Address <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="work-email"
+                      name="workEmail"
+                      class="form-input"
+                      placeholder="name@example.com"
+                      autocomplete="email"
+                      required
+                    />
+                    <p class="field-error" id="error-work-email" role="alert"></p>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="company" class="form-label">Organization (Optional)</label>
+                    <input
+                      type="text"
+                      id="company"
+                      name="company"
+                      class="form-input"
+                      placeholder="Sample Company"
+                      autocomplete="organization"
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="service-interest" class="form-label">Service Interest</label>
+                    <select id="service-interest" name="serviceInterest" class="form-select">
+                      <option value="Web Design & Engineering">Web Design &amp; Engineering</option>
+                      <option value="Brand & Visual Systems">Brand &amp; Visual Systems</option>
+                      <option value="Product UX & Architecture">Product UX &amp; Architecture</option>
+                      <option value="Full Digital Concept">Full Digital Concept</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="budget-range" class="form-label">Example Project Scope</label>
+                  <select id="budget-range" name="budgetRange" class="form-select">
+                    <option value="Brand Identity Refresh">Brand Identity Refresh</option>
+                    <option value="Marketing Website Redesign">Marketing Website Redesign</option>
+                    <option value="Design System & UI Kit">Design System &amp; UI Kit</option>
+                    <option value="End-to-End Web Platform">End-to-End Web Platform</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <div class="label-row">
+                    <label for="project-details" class="form-label">
+                      Project Brief <span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <span class="char-counter" id="char-counter">0 / 600</span>
+                  </div>
+                  <textarea
+                    id="project-details"
+                    name="projectDetails"
+                    class="form-textarea"
+                    rows="4"
+                    maxlength="600"
+                    placeholder="Enter a sample project description to test client-side validation..."
+                    required
+                  ></textarea>
+                  <p class="field-error" id="error-project-details" role="alert"></p>
+                </div>
+
+                <div class="form-footer">
+                  <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                    Preview Demo Submission
+                  </button>
+                  <p class="form-privacy-note">
+                    Front-end demo only. No data is transmitted or stored.
+                  </p>
+                </div>
+              </form>
+
+              <!-- Form Demo Confirmation State -->
+              <div
+                id="form-success"
+                class="form-success"
+                role="status"
+                aria-live="polite"
+                hidden
+              >
+                <div class="success-badge-text">Front-End Demo Preview</div>
+                <h3 class="success-title">Demo entry validated, <span id="success-name"></span>.</h3>
+                <p class="success-message">
+                  This is a simulated confirmation for <strong id="success-service"></strong>
+                  (<strong id="success-email"></strong>). No message was sent to a server because
+                  NOVA DIGITAL is a fictional portfolio concept.
+                </p>
+                <div class="success-summary">
+                  <div class="summary-row">
+                    <span>Selected Scope</span>
+                    <span id="success-budget"></span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Submission Mode</span>
+                    <span id="success-ref"></span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-secondary" id="reset-form-btn">
+                  Reset Demo Form
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Professional Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="footer-wordmark">NOVA DIGITAL</a>
+            <p class="footer-tagline">
+              Fictional digital design and engineering agency concept created for a website
+              development portfolio.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h2 class="footer-heading">Navigation</h2>
+            <ul class="footer-links">
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#why-us">Why Choose Us</a></li>
+              <li><a href="#contact">Contact Demo</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2 class="footer-heading">Portfolio Info</h2>
+            <ul class="footer-meta-list">
+              <li>Fictional Agency Concept</li>
+              <li>Built with HTML, CSS &amp; Vanilla JS</li>
+              <li>Front-End Demonstration Only</li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-top-col">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-links">
+              <li><a href="#contact">Try Contact Form Demo</a></li>
+              <li><a href="#services">Service Disciplines</a></li>
+            </ul>
+            <button type="button" class="back-to-top" id="back-to-top">
+              Back to top <span aria-hidden="true">&uarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="current-year">2026</span> NOVA DIGITAL &mdash; Fictional Agency Concept.</p>
+          <p class="footer-note">Created for a website development portfolio.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
