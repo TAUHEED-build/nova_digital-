@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# NOVA DIGITAL
 
-# Run and deploy your AI Studio app
+A modern, premium and responsive digital agency website concept.
 
-This contains everything you need to run your app locally.
+## Overview
+NOVA DIGITAL is an independent front-end development project created to demonstrate modern website design and development skills.
 
-View your app in AI Studio: https://ai.studio/apps/d0416cca-e117-4647-970a-f8ff9c445271
+## Features
+- Premium and minimal design
+- Responsive desktop, tablet and mobile layouts
+- Modern navigation
+- Services and About sections
+- Smooth animations and hover effects
+- Contact form interface
+- Clean typography and layout
 
-## Run Locally
+## Technologies Used
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
 
-**Prerequisites:**  Node.js
+## Project Purpose
+Created as a portfolio project to showcase front-end development, responsive design and user interface skills.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Developer
+Tauheed Qadir
